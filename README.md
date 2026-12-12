@@ -35,3 +35,7 @@ npm run web
 ```bash
 npx expo start -c
 ```
+
+## Live Demo
+
+[View Live App](https://userauth02.netlify.app/)
